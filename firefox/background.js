@@ -25,7 +25,7 @@ const targetAdIds = [
   "CAMPA_ENERGY"
 ];
 
-const MUTE_ALL_ADS = false; // Set to true to mute all ads
+const MUTE_ALL_ADS = true; // Set to true to mute all ads
 
 const durationRegexes = [
   /(\d{1,3})s(?:Eng(?:lish)?|Hin(?:di)?)/i,      // "20sEng", "15sHindi", "10sHin"
