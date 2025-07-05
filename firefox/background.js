@@ -26,6 +26,7 @@ const targetAdIds = [
 ];
 
 const MUTE_ALL_ADS = true; // Set to true to mute all ads
+const CLAMP_AD_DURATION = 40; // Set based on empirical data from Sports ads
 
 const durationRegexes = [
   /(\d{1,3})s(?:Eng(?:lish)?|Hin(?:di)?)/i,      // "20sEng", "15sHindi", "10sHin"
@@ -48,7 +49,7 @@ browser.webRequest.onBeforeRequest.addListener(
         for (const regex of durationRegexes) {
           const match = adName.match(regex);
           if (match) {
-            durationSec = parseInt(match[1], 10);
+            durationSec = Math.min(CLAMP_AD_DURATION, parseInt(match[1], 10));
             break;
           }
         }
