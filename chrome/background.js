@@ -14,7 +14,6 @@ const targetAdIds = [
   "DREAM11",
   "PARLE",
   "GIC_HEALTH",
-  "PARLE_20_20",
   "HIDE_AND_SEEK",
   "GOOGLE",
   "GIC_INSURANCE",
