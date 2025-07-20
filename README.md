@@ -1,3 +1,34 @@
+
+<div align="right">
+  <details>
+    <summary >🌐 Language</summary>
+    <div>
+      <div align="center">
+        <a href="https://openaitx.github.io/view.html?user=pea1bee&project=hotstar-ipl-ad-mute&lang=en">English</a>
+        | <a href="https://openaitx.github.io/view.html?user=pea1bee&project=hotstar-ipl-ad-mute&lang=zh-CN">简体中文</a>
+        | <a href="https://openaitx.github.io/view.html?user=pea1bee&project=hotstar-ipl-ad-mute&lang=zh-TW">繁體中文</a>
+        | <a href="https://openaitx.github.io/view.html?user=pea1bee&project=hotstar-ipl-ad-mute&lang=ja">日本語</a>
+        | <a href="https://openaitx.github.io/view.html?user=pea1bee&project=hotstar-ipl-ad-mute&lang=ko">한국어</a>
+        | <a href="https://openaitx.github.io/view.html?user=pea1bee&project=hotstar-ipl-ad-mute&lang=hi">हिन्दी</a>
+        | <a href="https://openaitx.github.io/view.html?user=pea1bee&project=hotstar-ipl-ad-mute&lang=th">ไทย</a>
+        | <a href="https://openaitx.github.io/view.html?user=pea1bee&project=hotstar-ipl-ad-mute&lang=fr">Français</a>
+        | <a href="https://openaitx.github.io/view.html?user=pea1bee&project=hotstar-ipl-ad-mute&lang=de">Deutsch</a>
+        | <a href="https://openaitx.github.io/view.html?user=pea1bee&project=hotstar-ipl-ad-mute&lang=es">Español</a>
+        | <a href="https://openaitx.github.io/view.html?user=pea1bee&project=hotstar-ipl-ad-mute&lang=it">Italiano</a>
+        | <a href="https://openaitx.github.io/view.html?user=pea1bee&project=hotstar-ipl-ad-mute&lang=ru">Русский</a>
+        | <a href="https://openaitx.github.io/view.html?user=pea1bee&project=hotstar-ipl-ad-mute&lang=pt">Português</a>
+        | <a href="https://openaitx.github.io/view.html?user=pea1bee&project=hotstar-ipl-ad-mute&lang=nl">Nederlands</a>
+        | <a href="https://openaitx.github.io/view.html?user=pea1bee&project=hotstar-ipl-ad-mute&lang=pl">Polski</a>
+        | <a href="https://openaitx.github.io/view.html?user=pea1bee&project=hotstar-ipl-ad-mute&lang=ar">العربية</a>
+        | <a href="https://openaitx.github.io/view.html?user=pea1bee&project=hotstar-ipl-ad-mute&lang=fa">فارسی</a>
+        | <a href="https://openaitx.github.io/view.html?user=pea1bee&project=hotstar-ipl-ad-mute&lang=tr">Türkçe</a>
+        | <a href="https://openaitx.github.io/view.html?user=pea1bee&project=hotstar-ipl-ad-mute&lang=vi">Tiếng Việt</a>
+        | <a href="https://openaitx.github.io/view.html?user=pea1bee&project=hotstar-ipl-ad-mute&lang=id">Bahasa Indonesia</a>
+      </div>
+    </div>
+  </details>
+</div>
+
 ![HOTSTAR IPL AD Muter](chrome/128.png?raw=true) 
 # Hotstar Ad Muter
 
