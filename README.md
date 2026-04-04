@@ -1,23 +1,26 @@
-![HOTSTAR IPL AD Muter](chrome/128.png?raw=true) 
+![HOTSTAR IPL AD Muter](chrome/128.png?raw=true)
+
 # Hotstar Ad Muter
 
 This tiny browser extension auto mutes certain ads in live sport streams on Hotstar like IPL by intercepting Hotstar's ad tracking pixels. It also dynamically determines how long to mute by guessing the duration of the ad from the ad identifier.
 
 Provides respite to your ears by muting the following ads out of the box: **Parle Marie, Vimal Elaichi, Kamla Pasand, My11 Circle, Poker Baazi, Policy Bazaar**.
 
-Note: I made this browser add-on for personal use and may add or remove ads to mute in the future from the current ad mute list. Please feel free to fork the repo to add your own customizations or read the customize section to add your own custom ad mute lists. 
+Updated for **IPL 2026**: also mutes **BKT Tyres**, **Hotstar TadkaFerry promos**, **IPL19 Wakhre's Swag promo**, **IPL19 Rishabh Pant promo**, and all `PR-26-` prefixed 2026 IPL promo ads.
+
+Note: I made this browser add-on for personal use and may add or remove ads to mute in the future from the current ad mute list. Please feel free to fork the repo to add your own customizations or read the customize section to add your own custom ad mute lists.
 
 ---
 
-## Installation 
+## Installation
 
- **Clone** this repository to your computer 
+**Clone** this repository to your computer
 
-   ```bash
-   git clone https://github.com/pea1bee/hotstar-ipl-ad-mute
-   ```
-   
-   (alternatively, you can download the zip here: https://github.com/pea1bee/hotstar-ipl-ad-mute/archive/refs/heads/main.zip)
+```bash
+git clone https://github.com/pea1bee/hotstar-ipl-ad-mute
+```
+
+(alternatively, you can download the zip here: https://github.com/pea1bee/hotstar-ipl-ad-mute/archive/refs/heads/main.zip)
 
 ## Google Chrome installation
 
@@ -30,7 +33,8 @@ Note: I made this browser add-on for personal use and may add or remove ads to m
 Note: For other Chromium-based browsers like **Microsoft Edge** or **Brave**, follow the same steps. Just change the url to `edge://extensions/` or `brave://extensions/`
 
 ## Mozilla Firefox installation
-1. **Open Firefox**, and go to `about:debugging` 
+
+1. **Open Firefox**, and go to `about:debugging`
 2. Click **This Firefox**
 3. Click **Load Temporary Add-on**
 4. Select `manifest.json` file inside `hotstar-ipl-ad-mute/firefox` folder
@@ -42,11 +46,12 @@ Note: The extension installs and remains installed until you remove it or restar
 
 ## Customize
 
+### Mute all Ads
 
-### Mute all Ads 
 You can set the `MUTE_ALL_ADS` variable in `background.js` to `true` to mute all the ads.
 
 ### Mute by AD IDs
+
 You can customize which ads are muted by modifying the `targetAdIds` array in `background.js`.  
 To add a new ad keyword:
 
@@ -60,6 +65,7 @@ const targetAdIds = [
 ```
 
 ### Steps to find ad identifiers (Google Chrome):
+
 1. **Open Chrome**, and go to the Extensions page `chrome://extensions/`
 2. Find and select `Hotstar IPL Ad Muter` extension. Click on "Details"
 3. Click on the section labeled "Inspect views"
@@ -70,11 +76,11 @@ Alternatively, you can also open your browser dev tools and look for URLs that b
 
 ---
 
-
 ## Caveats
+
 - Sometimes broadcasters try to squeeze in one more ad before the next over begins. If the ad gets cut short abruptly, the live action may stay muted for a few extra seconds before the extension unmutes the tab
 - This extension may break if Hotstar change their current tracking pixel URLs or change the format or keywords used in their ad identifiers
 
 ## License
 
-MIT © 2025
+MIT © 2026
